@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech product</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="fonts.googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="cdnjs.cloudflare.com">
+    <style>
+h1 {
+    font-family: 'Inika', serif;
+    font-weight: bold;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+}
+.navbar {
+    background-color: #DC9AF2;
+    color: black;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px; 
+}
+
+.logo img {
+    width:150px;
+    height:150px; 
+}
+
+.search-container {
+    display: flex;
+    flex-grow: 1; 
+    max-width: 600px; 
+    margin: 0 20px;
+}
+
+.search-container input[type=text] {
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    width: 100%;
+}
+
+.search-container button {
+    padding: 10px 15px;
+    color: black;
+    font-size: 1.4rem;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.icons-buttons {
+    display: flex;
+    align-items: center;
+}
+
+.icon {
+    color: black;
+    padding: 10px;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.nav-button {
+    background-color: green;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-left: 10px;
+}
+
+.nav-button:hover, .icon:hover {
+   
+    color: black;
+}
+
+.navbar-bottom {
+    display: flex;
+    justify-content: center; 
+}
+
+.navbar-bottom a {
+    color: black;
+    padding: 14px 20px;
+    text-decoration: none;
+    text-align: center;
+    font-size:1.4rem
+
+}
+
+.navbar-bottom a:hover {
+    background-color: #ddd;
+    color: black;
+}
+
+
+
+
+
+
+   .footer {
+    padding: 50px;
+    background: #E8FF64;
+}
+
+.footer-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-left .logo {
+    width: 200px;
+}
+
+.footer-left h2 {
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.footer-grid {
+    margin-top: 40px;
+    display: grid;
+    margin:80px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 80px;
+}
+
+.footer-col h3 {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    line-height: 2;
+
+}
+
+.footer-col p {
+    font-size: 1.1rem;
+    margin: 8px 0;
+    cursor: pointer;
+    line-height: 2;
+}
+
+.footer-col p i {
+    gap:30px;
+    margin-right: 10px;
+}
+
+.social-icons {
+    margin-top: 40px;
+    font-size: 40px;
+    display: flex;
+    text-align: right;
+    gap: 35px;
+    margin-left:900px;
+}
+
+.social-icons i {
+    cursor: pointer;
+}
+
+h1 {
+        font-size: 48px;
+        font-weight: 700;
+        margin-bottom: 40px;
+    }
+
+    .blog-card {
+        background: #1BA7A7;
+        padding: 40px;
+        margin:0 auto;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        color: white;
+        max-width: 1200px;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+
+    .blog-image img {
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .text-content {
+        max-width: 900px;
+    }
+
+    .text-content h2 {
+        font-size: 38px;
+        color:black;
+        line-height: 2;
+        margin: 0 0 20px;
+        font-weight: 700;
+        text-align: center;
+    }
+
+    .text-content p {
+        font-size: 20px;
+        line-height: 1.6;
+        color: #ffffff;
+        margin: 10px 0;
+    }
+
+    .label {
+        font-weight: bold;
+        color: #000;
+    }
+.main-title {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.brand-title {
+    font-size: 22px;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    margin:50px;
+}
+
+/* GRID ROW */
+.product-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin:50px;
+}
+
+/* CARD */
+.card {
+    background: #eeeeee;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.price {
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+button {
+    background: #ffd700;
+    border: none;
+    padding: 7px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.colors {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+/* COLOR DOTS */
+.dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+}
+
+.gray { background: gray; }
+.black { background: black; }
+.blue { background: #0033cc; }
+.silver { background: #cfcfcf; }
+
+/* Responsive */
+@media (max-width: 900px) {
+    .product-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .product-row {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+ </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="navbar-top">
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo"> 
+            </div>
+
+            <div class="search-container">
+                <input type="text" placeholder="Search...">
+                <button type="submit"><i class="fa fa-search"></i></button>
+            </div>
+
+            <div class="icons-buttons">
+                <a href="#cart" class="icon"><i class="fa fa-shopping-cart"></i></a>
+                <a href="#notifications" class="icon"><i class="fa fa-bell"></i></a>
+                <a href="register.html" class="nav-button">Register</a>
+                <a href="login.html" id="auth-button" class="nav-button">Login</a> 
+            </div>
+        </div>
+
+       
+        <nav class="navbar-bottom">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="product.html">Products</a>
+            <a href="service.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <a href="blogs.html">Blogs</a>
+        </nav>
+    </header>
+
+
+<h1 class="main-title">Refrigerator</h1>
+
+<!-- ---------------- SAMSUNG ---------------- -->
+<h2 class="brand-title">Samsung</h2>
+<div class="product-row">
+    <div class="card">
+        <img src="images/Rectangle 263.png">
+        <div class="price">$19900</div>
+        <button>Add To Cart</button>
+        <div class="colors">
+            <span class="dot gray"></span>
+            <span class="dot black"></span>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/Rectangle 264.png">
+        <div class="price">$24400</div>
+        <button>Add To Cart</button>
+        <div class="colors">
+            <span class="dot silver"></span>
+        </div>
+    </div>
+
+    <div class="card">
+         <img src="images/Rectangle 265.png">
+        <div class="price">$34900</div>
+        <button>Add To Cart</button>
+        <div class="colors">
+            <span class="dot black"></span>
+            <span class="dot gray"></span>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/Rectangle 266.png">
+        <div class="price">$19900</div>
+        <button>Add To Cart</button>
+        <div class="colors">
+            <span class="dot silver"></span>
+        </div>
+    </div>
+</div>
+
+<!-- ---------------- LG ---------------- -->
+<h2 class="brand-title">OLG</h2>
+<div class="product-row">
+    <div class="card">
+        <img src="images/Rectangle 267.png">
+        <div class="price">$19900</div>
+        <button>Add To Cart</button>
+        <div class="colors">
+            <span class="dot blue"></span>
+            <span class="dot black"></span>
+        </div>
+    </div>
+
+    <div class="card">
+         <img src="images/Rectangle 274.png">
+        <div class="price">$23500</div>
+        <button>Add To Cart</button>
+        <div class="colors">
+            <span class="dot silver"></span>
+        </div>
+    </div>
+
+    <div class="card">
+         <img src="images/Rectangle 269.png">
+        <div class="price">$24900</div>
+        <button>Add To Cart</button>
+        <div class="colors">
+            <span class="dot black"></span>
+        </div>
+    </div>
+
+    <div class="card">
+         <img src="images/Rectangle 270.png">
+        <div class="price">$29900</div>
+        <button>Add To Cart</button>
+        <div class="colors">
+            <span class="dot silver"></span>
+        </div>
+    </div>
+</div>
+
+<!-- ---------------- WHIRLPOOL ---------------- -->
+<h2 class="brand-title">Whirlpool</h2>
+<div class="product-row">
+    <div class="card">
+         <img src="images/Rectangle 271.png">
+        <div class="price">$17900</div>
+        <button>Add To Cart</button>
+        <div class="colors">
+            <span class="dot blue"></span>
+            <span class="dot black"></span>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/Rectangle 272.png">
+        <div class="price">$22900</div>
+        <button>Add To Cart</button>
+        <div class="colors">
+            <span class="dot gray"></span>
+        </div>
+    </div>
+
+    <div class="card">
+         <img src="images/Rectangle 273.png">
+        <div class="price">$26000</div>
+        <button>Add To Cart</button>
+        <div class="colors">
+            <span class="dot blue"></span>
+            <span class="dot silver"></span>
+        </div>
+    </div>
+
+    <div class="card">
+         <img src="images/Rectangle 274.png">
+        <div class="price">$37900</div>
+        <button>Add To Cart</button>
+        <div class="colors">
+            <span class="dot silver"></span>
+        </div>
+    </div>
+</div>
+
+<!-- ---------------- PANASONIC ---------------- -->
+<h2 class="brand-title">Panasonic</h2>
+<div class="product-row">
+    <div class="card">
+         <img src="images/Rectangle 275.png">
+        <div class="price">$19900</div>
+        <button>Add To Cart</button>
+        <div class="colors">
+            <span class="dot blue"></span>
+            <span class="dot black"></span>
+        </div>
+    </div>
+
+    <div class="card">
+         <img src="images/Rectangle 276.png">
+        <div class="price">$24900</div>
+        <button>Add To Cart</button>
+        <div class="colors">
+            <span class="dot silver"></span>
+        </div>
+    </div>
+
+    <div class="card">
+         <img src="images/Rectangle 263.png">
+        <div class="price">$25900</div>
+        <button>Add To Cart</button>
+        <div class="colors">
+            <span class="dot gray"></span>
+        </div>
+    </div>
+
+    <div class="card">
+         <img src="images/Rectangle 269.png">
+        <div class="price">$30900</div>
+        <button>Add To Cart</button>
+        <div class="colors">
+            <span class="dot silver"></span>
+        </div>
+    </div>
+</div>
+<br><br>
+
+
+
+
+<footer class="footer">
+    <div class="footer-left">
+        <img src="images/fl1.png" class="logo" alt="Logo">
+        <div class="footer-grid">
+        <div class="footer-col">
+            <h3>Company</h3>
+            <p>About US</p>
+            <p>Services</p>
+            <p>Community</p>
+            <p>Testimonial</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Support</h3>
+            <p>Help Center</p>
+            <p>Webians</p>
+            <p>Feedback</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Links</h3>
+            <p>Course</p>
+            <p>Service</p>
+            <p>All in ond</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact US</h3>
+            <p><i class="fa-solid fa-phone"></i> +917789879034</p>
+            <p><i class="fa-solid fa-envelope"></i> nazer2000@gmail</p>
+        </div>
+    </div>
+
+   
+    </div>
+    <div class="social-icons">
+        <i class="fa-brands fa-google"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-facebook"></i>
+    </div>
+    
+</footer>
+</body>
+</html>

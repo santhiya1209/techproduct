@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech product</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="fonts.googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="cdnjs.cloudflare.com">
+    <style>
+h1 {
+    font-family: 'Inika', serif;
+    font-weight: bold;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+}
+.navbar {
+    background-color: #DC9AF2;
+    color: black;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px; 
+}
+
+.logo img {
+    width:150px;
+    height:150px; 
+}
+
+.search-container {
+    display: flex;
+    flex-grow: 1; 
+    max-width: 600px; 
+    margin: 0 20px;
+}
+
+.search-container input[type=text] {
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    width: 100%;
+}
+
+.search-container button {
+    padding: 10px 15px;
+    color: black;
+    font-size: 1.4rem;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.icons-buttons {
+    display: flex;
+    align-items: center;
+}
+
+.icon {
+    color: black;
+    padding: 10px;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.nav-button {
+    background-color: green;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-left: 10px;
+}
+
+.nav-button:hover, .icon:hover {
+   
+    color: black;
+}
+
+.navbar-bottom {
+    display: flex;
+    justify-content: center; 
+}
+
+.navbar-bottom a {
+    color: black;
+    padding: 14px 20px;
+    text-decoration: none;
+    text-align: center;
+    font-size:1.4rem
+
+}
+
+.navbar-bottom a:hover {
+    background-color: #ddd;
+    color: black;
+}
+
+
+
+
+
+
+   .footer {
+    padding: 50px;
+    background: #E8FF64;
+}
+
+.footer-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-left .logo {
+    width: 200px;
+}
+
+.footer-left h2 {
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.footer-grid {
+    margin-top: 40px;
+    display: grid;
+    margin:80px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 80px;
+}
+
+.footer-col h3 {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    line-height: 2;
+
+}
+
+.footer-col p {
+    font-size: 1.1rem;
+    margin: 8px 0;
+    cursor: pointer;
+    line-height: 2;
+}
+
+.footer-col p i {
+    gap:30px;
+    margin-right: 10px;
+}
+
+.social-icons {
+    margin-top: 40px;
+    font-size: 40px;
+    display: flex;
+    text-align: right;
+    gap: 35px;
+    margin-left:900px;
+}
+
+.social-icons i {
+    cursor: pointer;
+}
+
+h1 {
+        font-size: 48px;
+        font-weight: 700;
+        margin-bottom: 40px;
+    }
+
+    .blog-card {
+        background: #1BA7A7;
+        padding: 40px;
+        margin:0 auto;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        color: white;
+        max-width: 1200px;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+
+    .blog-image img {
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .text-content {
+        max-width: 900px;
+    }
+
+    .text-content h2 {
+        font-size: 38px;
+        color:black;
+        line-height: 2;
+        margin: 0 0 20px;
+        font-weight: 700;
+        text-align: center;
+    }
+
+    .text-content p {
+        font-size: 20px;
+        line-height: 1.6;
+        color: #ffffff;
+        margin: 10px 0;
+    }
+
+    .label {
+        font-weight: bold;
+        color: #000;
+    }
+      h1 {
+        margin-bottom: 30px;
+    }
+
+    .blog-card {
+        background: #0fb9b1;
+        color: white;
+        padding: 25px;
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+        gap: 25px;
+        margin-bottom: 25px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .blog-card img {
+        width: 400px;
+        height: 300px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .content h2 {
+        margin: 0 0 10px;
+        font-size: 1.6rem;
+        font-weight: bold;
+        color: black;
+        line-height: 2;
+        text-align: center;
+    }
+
+    .content p {
+        margin: 0;
+        font-size: 1.3rem;
+        line-height: 2;
+    }
+
+    /* Responsive */
+    @media (max-width: 700px) {
+        .blog-card {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .blog-card img {
+            width: 110px;
+            height: 110px;
+        }
+    }
+
+ </style>
+</head>
+<body>
+   <header class="navbar">
+        <div class="navbar-top">
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo"> 
+            </div>
+
+            <div class="search-container">
+                <input type="text" placeholder="Search...">
+                <button type="submit"><i class="fa fa-search"></i></button>
+            </div>
+
+            <div class="icons-buttons">
+                <a href="#cart" class="icon"><i class="fa fa-shopping-cart"></i></a>
+                <a href="#notifications" class="icon"><i class="fa fa-bell"></i></a>
+                <a href="register.html" class="nav-button">Register</a>
+                <a href="login.html" id="auth-button" class="nav-button">Login</a> 
+            </div>
+        </div>
+
+       
+        <nav class="navbar-bottom">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="product.html">Products</a>
+            <a href="service.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <a href="blogs.html">Blogs</a>
+        </nav>
+    </header>
+
+<br><br>
+<h1>Blogs</h1>
+
+<!-- Blog Card 1 -->
+<div class="blog-card">
+    <img src="images/Ellipse 85.png" alt="Icon 1">
+    <div class="content">
+        <h2>Hardware Meets Elegance</h2>
+        <p>
+            Performance: Powered by the Snapdragon 8 Elite, backed with up to 16GB of RAM and
+            1TB of storage. It also includes airplane-friendly eSIM support.<br><br>
+            Display: A 6.73” pOLED panel with 120Hz refresh rate, super-bright, and scratch-resistant.<br><br>
+            Design: Metal-glass back with vegan leather options, plus IP68 water and dust resistance.
+        </p>
+    </div>
+</div>
+
+<!-- Blog Card 2 -->
+<div class="blog-card">
+    <img src="images/Ellipse 86.png" alt="Icon 2">
+    <div class="content">
+        <h2>Smart Features Go Mainstream</h2>
+        <p>
+            Motorola packs the Razr Ultra with AI features like Moto AI, Google Gemini, Meta AI, and
+            Perplexity. Look & Talk, Image Studio, and Playlist Studio enhance everyday use.
+        </p>
+    </div>
+</div>
+
+<!-- Blog Card 3 -->
+<div class="blog-card">
+    <img src="images/Ellipse 87.png" alt="Icon 3">
+    <div class="content">
+        <h2>Camera That Sees Clearly</h2>
+        <p>
+            The camera setup includes three 50 MP lenses tuned with Pantone color accuracy.
+            AI-enhanced modes like Group Shot and Action Shot improve photography results.
+        </p>
+    </div>
+</div>
+
+<!-- Blog Card 4 -->
+<div class="blog-card">
+    <img src="images/Ellipse 88.png" alt="Icon 4">
+    <div class="content">
+        <h2>Power & Privilege</h2>
+        <p>
+            Charging: Fast charging up to 68W wired + 30W wireless (charger sold separately).<br><br>
+            Battery: 5000mAh long-lasting power. Software support lasts three years of updates.
+        </p>
+    </div>
+</div>
+
+
+<footer class="footer">
+    <div class="footer-left">
+        <img src="images/fl1.png" class="logo" alt="Logo">
+        <div class="footer-grid">
+        <div class="footer-col">
+            <h3>Company</h3>
+            <p>About US</p>
+            <p>Services</p>
+            <p>Community</p>
+            <p>Testimonial</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Support</h3>
+            <p>Help Center</p>
+            <p>Webians</p>
+            <p>Feedback</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Links</h3>
+            <p>Course</p>
+            <p>Service</p>
+            <p>All in ond</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact US</h3>
+            <p><i class="fa-solid fa-phone"></i> +917789879034</p>
+            <p><i class="fa-solid fa-envelope"></i> nazer2000@gmail</p>
+        </div>
+    </div>
+
+   
+    </div>
+    <div class="social-icons">
+        <i class="fa-brands fa-google"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-facebook"></i>
+    </div>
+    
+</footer>
+</body>
+</html>

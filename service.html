@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech product</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="fonts.googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="cdnjs.cloudflare.com">
+    <style>
+h1 {
+    font-family: 'Inika', serif;
+    font-weight: bold;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+}
+.navbar {
+    background-color: #DC9AF2;
+    color: black;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px; 
+}
+
+.logo img {
+    width:150px;
+    height:150px; 
+}
+
+.search-container {
+    display: flex;
+    flex-grow: 1; 
+    max-width: 600px; 
+    margin: 0 20px;
+}
+
+.search-container input[type=text] {
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    width: 100%;
+}
+
+.search-container button {
+    padding: 10px 15px;
+    color: black;
+    font-size: 1.4rem;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.icons-buttons {
+    display: flex;
+    align-items: center;
+}
+
+.icon {
+    color: black;
+    padding: 10px;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.nav-button {
+    background-color: green;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-left: 10px;
+}
+
+.nav-button:hover, .icon:hover {
+   
+    color: black;
+}
+
+.navbar-bottom {
+    display: flex;
+    justify-content: center; 
+}
+
+.navbar-bottom a {
+    color: black;
+    padding: 14px 20px;
+    text-decoration: none;
+    text-align: center;
+    font-size:1.4rem
+
+}
+
+.navbar-bottom a:hover {
+    background-color: #ddd;
+    color: black;
+}
+
+
+
+
+
+
+   .footer {
+    padding: 50px;
+    background: #E8FF64;
+}
+
+.footer-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-left .logo {
+    width: 200px;
+}
+
+.footer-left h2 {
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.footer-grid {
+    margin-top: 40px;
+    display: grid;
+    margin:80px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 80px;
+}
+
+.footer-col h3 {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    line-height: 2;
+
+}
+
+.footer-col p {
+    font-size: 1.1rem;
+    margin: 8px 0;
+    cursor: pointer;
+    line-height: 2;
+}
+
+.footer-col p i {
+    gap:30px;
+    margin-right: 10px;
+}
+
+.social-icons {
+    margin-top: 40px;
+    font-size: 40px;
+    display: flex;
+    text-align: right;
+    gap: 35px;
+    margin-left:900px;
+}
+
+.social-icons i {
+    cursor: pointer;
+}
+
+h1 {
+        font-size: 48px;
+        font-weight: 700;
+        margin-bottom: 40px;
+    }
+
+    .blog-card {
+        background: #1BA7A7;
+        padding: 40px;
+        margin:0 auto;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        color: white;
+        max-width: 1200px;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+
+    .blog-image img {
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .text-content {
+        max-width: 900px;
+    }
+
+    .text-content h2 {
+        font-size: 38px;
+        color:black;
+        line-height: 2;
+        margin: 0 0 20px;
+        font-weight: 700;
+        text-align: center;
+    }
+
+    .text-content p {
+        font-size: 20px;
+        line-height: 1.6;
+        color: #ffffff;
+        margin: 10px 0;
+    }
+
+    .label {
+        font-weight: bold;
+        color: #000;
+    }
+
+    .container {
+    width: 80%;
+    max-width: 850px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.title {
+    font-size: 40px;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.subtitle {
+    margin-bottom: 40px;
+    font-size: 1.2rem;
+    color: black;
+}
+
+.card {
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: black;
+}
+
+.card h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.card ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.card ul li {
+    margin-bottom: 6px;
+    font-size: 1.2rem;
+     line-height: 2;
+}
+
+.card p {
+    margin: 0;
+    line-height: 2;
+    font-size: 1.2rem;
+}
+
+.icon img {
+    width: 60px;
+}
+
+/* Colors matching your design */
+.purple {
+    background: #dcb3ff;
+}
+
+.orange {
+    background: #ffd796;
+}
+
+.teal {
+    background: #a9e9e9;
+}
+
+.pink {
+    background: #ffc0cb;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .container {
+        width: 92%;
+    }
+}
+
+ </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="navbar-top">
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo"> 
+            </div>
+
+            <div class="search-container">
+                <input type="text" placeholder="Search...">
+                <button type="submit"><i class="fa fa-search"></i></button>
+            </div>
+
+            <div class="icons-buttons">
+                <a href="#cart" class="icon"><i class="fa fa-shopping-cart"></i></a>
+                <a href="#notifications" class="icon"><i class="fa fa-bell"></i></a>
+                <a href="register.html" class="nav-button">Register</a>
+                <a href="login.html" id="auth-button" class="nav-button">Login</a> 
+            </div>
+        </div>
+
+       
+        <nav class="navbar-bottom">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="product.html">Products</a>
+            <a href="service.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <a href="blogs.html">Blogs</a>
+        </nav>
+    </header>
+
+ <div class="container">
+        <h1 class="title">Service</h1>
+        <p class="subtitle">We Provide More Than High - Tech Product</p>
+
+        <!-- Life Time Guarantee -->
+        <div class="card purple">
+            <div class="icon">
+                <img src="images/s1.png" alt="shield">
+            </div>
+            <h2>Life Time Guarantee</h2>
+            <ul>
+                <li>Lifetime software security updates</li>
+                <li>Free repairs for manufacturing defects in electrical parts</li>
+                <li>Free technician visits for qualified issues</li>
+            </ul>
+        </div>
+
+        <!-- Good Price -->
+        <div class="card orange">
+            <div class="icon">
+                <img src="images/s2.png" alt="price tag">
+            </div>
+            <h2>Good Price</h2>
+            <p>
+                Looking for the best deals on the gadgets and appliances you rely on every day?  
+                We've got you covered with high-performance tech at budget-friendly prices!
+            </p>
+        </div>
+
+        <!-- Free Software Updates -->
+        <div class="card teal">
+            <div class="icon">
+                <img src="images/s3.png" alt="laptop">
+            </div>
+            <h2>Free Software updates</h2>
+            <ul>
+                <li>Regular security patches, performance boosts & new features</li>
+                <li>Stay up-to-date with the latest AI cooling algorithms</li>
+                <li>Improved work-cycle optimization</li>
+            </ul>
+        </div>
+
+        <!-- 24/7 Support System -->
+        <div class="card pink">
+            <div class="icon">
+                <img src="images/s4.png" alt="support">
+            </div>
+            <h2>24/7 Support System</h2>
+            <p>
+                We don’t just sell technology — we stand by it.  
+                Our Product Support System is designed to deliver seamless, long-term assistance across your entire smart-home ecosystem.
+            </p>
+        </div>
+    </div>
+
+<br><br>
+
+
+
+
+<footer class="footer">
+    <div class="footer-left">
+        <img src="images/fl1.png" class="logo" alt="Logo">
+        <div class="footer-grid">
+        <div class="footer-col">
+            <h3>Company</h3>
+            <p>About US</p>
+            <p>Services</p>
+            <p>Community</p>
+            <p>Testimonial</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Support</h3>
+            <p>Help Center</p>
+            <p>Webians</p>
+            <p>Feedback</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Links</h3>
+            <p>Course</p>
+            <p>Service</p>
+            <p>All in ond</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact US</h3>
+            <p><i class="fa-solid fa-phone"></i> +917789879034</p>
+            <p><i class="fa-solid fa-envelope"></i> nazer2000@gmail</p>
+        </div>
+    </div>
+
+   
+    </div>
+    <div class="social-icons">
+        <i class="fa-brands fa-google"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-facebook"></i>
+    </div>
+    
+</footer>
+</body>
+</html>

@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech product</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="fonts.googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="cdnjs.cloudflare.com">
+    <style>
+h1 {
+    font-family: 'Inika', serif;
+    font-weight: bold;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+}
+.navbar {
+    background-color: #DC9AF2;
+    color: black;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px; 
+}
+
+.logo img {
+    width:150px;
+    height:150px; 
+}
+
+.search-container {
+    display: flex;
+    flex-grow: 1; 
+    max-width: 600px; 
+    margin: 0 20px;
+}
+
+.search-container input[type=text] {
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    width: 100%;
+}
+
+.search-container button {
+    padding: 10px 15px;
+    color: black;
+    font-size: 1.4rem;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.icons-buttons {
+    display: flex;
+    align-items: center;
+}
+
+.icon {
+    color: black;
+    padding: 10px;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.nav-button {
+    background-color: green;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-left: 10px;
+}
+
+.nav-button:hover, .icon:hover {
+   
+    color: black;
+}
+
+.navbar-bottom {
+    display: flex;
+    justify-content: center; 
+}
+
+.navbar-bottom a {
+    color: black;
+    padding: 14px 20px;
+    text-decoration: none;
+    text-align: center;
+    font-size:1.4rem
+
+}
+
+.navbar-bottom a:hover {
+    background-color: #ddd;
+    color: black;
+}
+
+
+
+
+
+
+   .footer {
+    padding: 50px;
+    background: #E8FF64;
+}
+
+.footer-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-left .logo {
+    width: 200px;
+}
+
+.footer-left h2 {
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.footer-grid {
+    margin-top: 40px;
+    display: grid;
+    margin:80px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 80px;
+}
+
+.footer-col h3 {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    line-height: 2;
+
+}
+
+.footer-col p {
+    font-size: 1.1rem;
+    margin: 8px 0;
+    cursor: pointer;
+    line-height: 2;
+}
+
+.footer-col p i {
+    gap:30px;
+    margin-right: 10px;
+}
+
+.social-icons {
+    margin-top: 40px;
+    font-size: 40px;
+    display: flex;
+    text-align: right;
+    gap: 35px;
+    margin-left:900px;
+}
+
+.social-icons i {
+    cursor: pointer;
+}
+
+h1 {
+        font-size: 48px;
+        font-weight: 700;
+        margin-bottom: 40px;
+    }
+
+    .blog-card {
+        background: #1BA7A7;
+        padding: 40px;
+        margin:0 auto;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        color: white;
+        max-width: 1200px;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+
+    .blog-image img {
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .text-content {
+        max-width: 900px;
+    }
+
+    .text-content h2 {
+        font-size: 38px;
+        color:black;
+        line-height: 2;
+        margin: 0 0 20px;
+        font-weight: 700;
+        text-align: center;
+    }
+
+    .text-content p {
+        font-size: 20px;
+        line-height: 1.6;
+        color: #ffffff;
+        margin: 10px 0;
+    }
+
+    .label {
+        font-weight: bold;
+        color: #000;
+    }
+    .heading {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    
+}
+
+/* GRID LAYOUT */
+.product-container {
+    display: grid;
+    margin:0 auto;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 35px;
+    margin-left:95px;
+}
+
+/* CARD */
+.card {
+    background: #e4e4e4;
+    padding: 25px;
+    border-radius: 15px;
+    margin:0 auto;
+    text-align: center;
+    box-shadow: 0 4px 8px #d1d1d1;
+}
+
+/* Circular image */
+.img-circle {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: auto;
+    position: relative;
+}
+
+.img-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Product name */
+.card h2 {
+    margin-top: 15px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* Price */
+.price {
+    margin: 8px 0 12px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Button */
+.btn {
+    background: #ffd700;
+    padding: 10px 25px;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+/* Color Dots */
+.colors {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.dot {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+}
+
+/* Color samples */
+.c-black { background: #000; }
+.c-gray { background: #8ea2a7; }
+.c-teal { background: #3cb6b9; }
+.c-brown { background: #3a2d2d; }
+.c-pink  { background: #ffb2b2; }
+.c-blue  { background: #2a73d9; }
+
+/* Rating */
+.rating {
+    position: absolute;
+    bottom: 10px;
+    right: 20px;
+    display: flex;
+    gap: 3px;
+}
+
+.rating i {
+    color: gold;
+    font-size: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .heading {
+        font-size: 35px;
+    }
+    .img-circle {
+        width: 180px;
+        height: 180px;
+    }
+}
+
+ </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="navbar-top">
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo"> 
+            </div>
+
+            <div class="search-container">
+                <input type="text" placeholder="Search...">
+                <button type="submit"><i class="fa fa-search"></i></button>
+            </div>
+
+            <div class="icons-buttons">
+                <a href="#cart" class="icon"><i class="fa fa-shopping-cart"></i></a>
+                <a href="#notifications" class="icon"><i class="fa fa-bell"></i></a>
+                <a href="register.html" class="nav-button">Register</a>
+                <a href="login.html" id="auth-button" class="nav-button">Login</a> 
+            </div>
+        </div>
+
+       
+        <nav class="navbar-bottom">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="product.html">Products</a>
+            <a href="service.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <a href="blogs.html">Blogs</a>
+        </nav>
+    </header>
+
+<h1 class="heading">Oppo Brands</h1>
+
+<div class="product-container">
+
+    <!-- CARD 1 -->
+    <div class="card">
+        <div class="img-circle">
+            <img src="images/vv1.png" alt="">
+            <div class="rating" data-rate="4.5"></div>
+        </div>
+        <h2>Oppo 300</h2>
+        <div class="price">$39799</div>
+
+        <button class="btn">Add To Card</button>
+
+        <div class="colors">
+            <span class="dot c-brown"></span>
+            <span class="dot c-teal"></span>
+            <span class="dot c-gray"></span>
+        </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card">
+        <div class="img-circle">
+            <img src="images/vv2.png" alt="">
+            <div class="rating" data-rate="5"></div>
+        </div>
+        <h2>Oppo Y39</h2>
+        <div class="price">$19000</div>
+
+        <button class="btn">Add To Card</button>
+
+        <div class="colors">
+            <span class="dot c-brown"></span>
+            <span class="dot c-gray"></span>
+        </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+        <div class="img-circle">
+            <img src="images/vv3.png" alt="">
+            <div class="rating" data-rate="4.3"></div>
+        </div>
+        <h2>Oppo Y19</h2>
+        <div class="price">$12500</div>
+
+        <button class="btn">Add To Card</button>
+
+        <div class="colors">
+            <span class="dot c-black"></span>
+            <span class="dot c-teal"></span>
+        </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="card">
+        <div class="img-circle">
+            <img src="images/vv4.png" alt="">
+            <div class="rating" data-rate="4.9"></div>
+        </div>
+        <h2>Oppo X200</h2>
+        <div class="price">$54000</div>
+
+        <button class="btn">Add To Card</button>
+
+        <div class="colors">
+            <span class="dot c-pink"></span>
+            <span class="dot c-blue"></span>
+            <span class="dot c-black"></span>
+        </div>
+    </div>
+
+</div>
+<br><br>
+<div class="product-container">
+
+    <!-- CARD 1 -->
+    <div class="card">
+        <div class="img-circle">
+            <img src="images/vv5.png" alt="">
+            <div class="rating" data-rate="4.5"></div>
+        </div>
+        <h2>Oppo V50e</h2>
+        <div class="price">$31000</div>
+
+        <button class="btn">Add To Card</button>
+
+        <div class="colors">
+            <span class="dot c-brown"></span>
+            <span class="dot c-teal"></span>
+            <span class="dot c-gray"></span>
+        </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card">
+        <div class="img-circle">
+            <img src="images/vv6.png" alt="">
+            <div class="rating" data-rate="5"></div>
+        </div>
+        <h2>Oppo Y300</h2>
+        <div class="price">$21000</div>
+
+        <button class="btn">Add To Card</button>
+
+        <div class="colors">
+            <span class="dot c-brown"></span>
+            <span class="dot c-gray"></span>
+        </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+        <div class="img-circle">
+            <img src="images/vv7.png" alt="">
+            <div class="rating" data-rate="4.3"></div>
+        </div>
+        <h2>Oppo X100</h2>
+        <div class="price">$54000</div>
+
+        <button class="btn">Add To Card</button>
+
+        <div class="colors">
+            <span class="dot c-black"></span>
+            <span class="dot c-teal"></span>
+        </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="card">
+        <div class="img-circle">
+            <img src="images/vv8.png" alt="">
+            <div class="rating" data-rate="4.9"></div>
+        </div>
+        <h2>Oppo V50</h2>
+        <div class="price">$54000</div>
+
+        <button class="btn">Add To Card</button>
+
+        <div class="colors">
+            <span class="dot c-pink"></span>
+            <span class="dot c-blue"></span>
+            <span class="dot c-black"></span>
+        </div>
+    </div>
+
+</div>
+<br><br>
+<div class="product-container">
+
+    <!-- CARD 1 -->
+    <div class="card">
+        <div class="img-circle">
+            <img src="images/vv9.png" alt="">
+            <div class="rating" data-rate="4.5"></div>
+        </div>
+        <h2>Oppo V40</h2>
+        <div class="price">$34000</div>
+
+        <button class="btn">Add To Card</button>
+
+        <div class="colors">
+            <span class="dot c-brown"></span>
+            <span class="dot c-teal"></span>
+            <span class="dot c-gray"></span>
+        </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card">
+        <div class="img-circle">
+            <img src="images/vv10.png" alt="">
+            <div class="rating" data-rate="5"></div>
+        </div>
+        <h2>Oppo V29</h2>
+        <div class="price">$17000</div>
+
+        <button class="btn">Add To Card</button>
+
+        <div class="colors">
+            <span class="dot c-brown"></span>
+            <span class="dot c-gray"></span>
+        </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+        <div class="img-circle">
+            <img src="images/vv11.png" alt="">
+            <div class="rating" data-rate="4.3"></div>
+        </div>
+        <h2>Oppo V30</h2>
+        <div class="price">$34000</div>
+
+        <button class="btn">Add To Card</button>
+
+        <div class="colors">
+            <span class="dot c-black"></span>
+            <span class="dot c-teal"></span>
+        </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="card">
+        <div class="img-circle">
+            <img src="images/vv12.png" alt="">
+            <div class="rating" data-rate="4.9"></div>
+        </div>
+        <h2>Oppo Y27</h2>
+        <div class="price">$12000</div>
+
+        <button class="btn">Add To Card</button>
+
+        <div class="colors">
+            <span class="dot c-pink"></span>
+            <span class="dot c-blue"></span>
+            <span class="dot c-black"></span>
+        </div>
+    </div>
+
+</div>
+<br><br>
+<div class="product-container">
+
+    <!-- CARD 1 -->
+    <div class="card">
+        <div class="img-circle">
+            <img src="images/vv13.png" alt="">
+            <div class="rating" data-rate="4.5"></div>
+        </div>
+        <h2>Oppo T3x</h2>
+        <div class="price">$11999</div>
+
+        <button class="btn">Add To Card</button>
+
+        <div class="colors">
+            <span class="dot c-brown"></span>
+            <span class="dot c-teal"></span>
+            <span class="dot c-gray"></span>
+        </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card">
+        <div class="img-circle">
+            <img src="images/vv14.png" alt="">
+            <div class="rating" data-rate="5"></div>
+        </div>
+        <h2>Oppo X Fold5</h2>
+        <div class="price">$1,40.999</div>
+
+        <button class="btn">Add To Card</button>
+
+        <div class="colors">
+            <span class="dot c-brown"></span>
+            <span class="dot c-gray"></span>
+        </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+        <div class="img-circle">
+            <img src="images/vv15.png" alt="">
+            <div class="rating" data-rate="4.3"></div>
+        </div>
+        <h2>Oppo T4x</h2>
+        <div class="price">$14600</div>
+
+        <button class="btn">Add To Card</button>
+
+        <div class="colors">
+            <span class="dot c-black"></span>
+            <span class="dot c-teal"></span>
+        </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="card">
+        <div class="img-circle">
+            <img src="images/vv16.png" alt="">
+            <div class="rating" data-rate="4.9"></div>
+        </div>
+        <h2>Oppo V20</h2>
+        <div class="price">$27990</div>
+
+        <button class="btn">Add To Card</button>
+
+        <div class="colors">
+            <span class="dot c-pink"></span>
+            <span class="dot c-blue"></span>
+            <span class="dot c-black"></span>
+        </div>
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+<br><br>
+
+<footer class="footer">
+    <div class="footer-left">
+        <img src="images/fl1.png" class="logo" alt="Logo">
+        <div class="footer-grid">
+        <div class="footer-col">
+            <h3>Company</h3>
+            <p>About US</p>
+            <p>Services</p>
+            <p>Community</p>
+            <p>Testimonial</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Support</h3>
+            <p>Help Center</p>
+            <p>Webians</p>
+            <p>Feedback</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Links</h3>
+            <p>Course</p>
+            <p>Service</p>
+            <p>All in ond</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact US</h3>
+            <p><i class="fa-solid fa-phone"></i> +917789879034</p>
+            <p><i class="fa-solid fa-envelope"></i> nazer2000@gmail</p>
+        </div>
+    </div>
+
+   
+    </div>
+    <div class="social-icons">
+        <i class="fa-brands fa-google"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-facebook"></i>
+    </div>
+    
+</footer>
+</body>
+</html>
